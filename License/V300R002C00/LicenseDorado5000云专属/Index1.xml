@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Index formatVersion="1.0">
+<Info createTime="2018-12-03T17:54:32" operator="w00251510" />
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0G50.dat">
+<LSN>LIC20181203NY0G50</LSN>
+<Esn>ST000000002018120001</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0H50.dat">
+<LSN>LIC20181203NY0H50</LSN>
+<Esn>ST000000002018120002</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0I50.dat">
+<LSN>LIC20181203NY0I50</LSN>
+<Esn>ST000000002018120003</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0J50.dat">
+<LSN>LIC20181203NY0J50</LSN>
+<Esn>ST000000002018120004</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0K50.dat">
+<LSN>LIC20181203NY0K50</LSN>
+<Esn>ST000000002018120005</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+<Lic name="LICOceanStorDorado5000V3_V300R002_20181203NY0L50.dat">
+<LSN>LIC20181203NY0L50</LSN>
+<Esn>ST000000002018120006</Esn>
+<!--Internal Product Model-->
+<productName>Dorado5000 V3</productName>
+<!--Product-->
+<offeringProductName>OceanStor Dorado5000 V3</offeringProductName>
+</Lic>
+</Index>
